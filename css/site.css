@@ -97,7 +97,7 @@ em { font-style: italic; }
 }
 .nav a { text-decoration: none; }
 .nav-mark {
-  display: grid; place-items: center; width: 2.5rem; height: 2.5rem; border-radius: 50%;
+  display: grid; place-items: center; flex: none; width: 2.5rem; height: 2.5rem; border-radius: 50%;
   font: 800 .95rem/1 var(--display); font-stretch: 80%; letter-spacing: -.01em;
   background: rgba(255,255,255,.12);
 }
@@ -114,18 +114,14 @@ em { font-style: italic; }
   will-change: transform, width;
 }
 .nav.is-light .nav-pill { background: rgba(22,32,52,.08); }
-.nav-cta {
-  display: inline-flex; align-items: center; gap: .5rem; padding: .55rem .95rem .55rem .8rem;
-  border-radius: 999px; font-size: .93rem; font-weight: 600; background: var(--cobalt); color: #fff;
-}
-.dot { width: .5rem; height: .5rem; border-radius: 50%; background: #4ADE80; box-shadow: 0 0 0 3px rgba(74,222,128,.25); }
 
 @media (max-width: 760px) {
   .nav { width: calc(100% - 1.5rem); justify-content: space-between; }
   .nav-links a { padding: .5rem .55rem; font-size: .85rem; }
-  .nav-links a[href="#projetos"], .nav-links a[href="#stack"] { display: none; }
-  .nav-cta span:last-child { display: none; }
-  .nav-cta { padding: .55rem; }
+  .nav-links a[href="#stack"] { display: none; }
+}
+@media (max-width: 360px) {
+  .nav-links a { padding: .5rem .4rem; }
 }
 
 /* ---------- Hero líquido ---------- */
