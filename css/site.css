@@ -413,7 +413,7 @@ em { font-style: italic; }
 /* ---------- Formação (linha do tempo) ---------- */
 .edu { padding: clamp(4rem, 8vw, 6.5rem) 0 clamp(5rem, 9vw, 8rem); background: var(--paper); border-top: 1px solid var(--paper-2); }
 .timeline { list-style: none; margin-top: 2.4rem; display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; counter-reset: t; }
-.timeline li { position: relative; padding-top: 1.6rem; display: grid; gap: .5rem; }
+.timeline li { position: relative; padding-top: 1.6rem; display: grid; gap: .5rem; align-content: start; }
 .timeline li::before { content: ""; position: absolute; top: 0; left: 0; right: -1.5rem; height: 2px; background: rgba(22,32,52,.15); }
 .timeline li::after { content: ""; position: absolute; top: -5px; left: 0; width: 12px; height: 12px; border-radius: 50%; background: var(--cobalt); box-shadow: 0 0 0 4px var(--paper); }
 .timeline li:last-child::before { right: 0; }
