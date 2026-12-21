@@ -200,7 +200,7 @@ em { font-style: italic; }
   font: 800 clamp(2.6rem, 5vw, 4.25rem)/.95 var(--display); font-stretch: 78%; letter-spacing: -.03em;
   font-variant-numeric: tabular-nums; color: var(--ink);
 }
-.num-label { color: var(--mist); font-size: .98rem; line-height: 1.4; max-width: 16rem; }
+.num-label { color: var(--mist); font-size: .98rem; line-height: 1.4; max-width: 16rem; text-wrap: balance; }
 @media (max-width: 860px) {
   .numbers-list { grid-template-columns: repeat(2, 1fr); }
   .numbers-list li:nth-child(3) { padding-left: 0; border-left: 0; }
