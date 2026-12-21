@@ -434,7 +434,6 @@ em { font-style: italic; }
 .contact-inner { position: relative; z-index: 2; padding: clamp(6rem, 12vw, 10rem) 0 clamp(4rem, 7vw, 6rem); pointer-events: none; }
 .contact-inner a, .contact-inner button { pointer-events: auto; }
 .contact-title { font-size: clamp(3rem, 9vw, 8rem); line-height: .9; font-weight: 800; font-stretch: 76%; letter-spacing: -.012em; }
-.contact-lede { margin-top: 1.4rem; color: rgba(255,255,255,.82); font-size: 1.15rem; max-width: 46ch; }
 .contact-mail { margin-top: 2.6rem; display: flex; flex-wrap: wrap; align-items: center; gap: 1rem 1.5rem; }
 .mail {
   font: 700 clamp(1.5rem, 4.2vw, 3.2rem)/1.1 var(--display); letter-spacing: -.02em; text-decoration: none;
